@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated database (rebuild with create_db.py, load_products.py, generate_sales.py)
+*.db
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
